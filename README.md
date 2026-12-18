@@ -1,0 +1,2 @@
+# ESP32-Multimodal-Motor-Health-Monitoring
+An ESP32-based motor health monitoring system that uses temperature,vibration and current sensors to monitor motor condition.The system detects abnormal operating conditions and helps identify conditions and helps identify potential motor faults at an early stage. It aims to improve motor safety, reliability, and maintenance through real-time monitoring and data analysis.
